@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pdf
+eas_tmp_part_*.html
+eas_style.css
+merge_pdfs.py
+render_pdf.py
